@@ -2,6 +2,15 @@ import java.util.ArrayList;
 import java.util.List;
 
 class Solution {
+
+    public static void main(String[] args) {
+        Solution s = new Solution();
+        int[] nums = { 5,4,3,8 };
+        int[] result = s.resultArray(nums);
+        for (int num : result) {
+            System.out.print(num + " ");
+        }
+    }
     public int[] resultArray(int[] nums) {
         int[] result = new int[nums.length];
         List<Integer> arr1 = new ArrayList<>();
