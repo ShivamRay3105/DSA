@@ -1,6 +1,13 @@
 import java.util.HashMap;
 
 class Solution {
+
+    public static void main(String[] args) {
+        Solution s = new Solution();
+        String str = "abcabcbb";
+        int result = s.maximumLengthSubstring(str);
+        System.out.println(result);
+    }
     public int maximumLengthSubstring(String s) {
         int maxLength = 0;
         HashMap<Character, Integer> map = new HashMap<>();
