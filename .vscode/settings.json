@@ -4,5 +4,9 @@
     "java.configuration.updateBuildConfiguration": "automatic",
     "java.debug.settings.console": "integratedTerminal",
     "java.debug.settings.onBuildFailureProceed": false,
-    "java.project.outputPath": "bin"
+    "java.project.outputPath": "bin",
+    "java.project.sourcePaths": [
+        "DAY 28/EASY/3545. Minimum Deletions for At Most K Distinct",
+        "DAY 29/EASY/9. Palindrome Number"
+    ]
 }
