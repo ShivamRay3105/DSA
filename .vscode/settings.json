@@ -7,9 +7,10 @@
     "java.project.outputPath": "bin",
     "java.project.sourcePaths": [
         "DAY 29/EASY/9. Palindrome Number",
+        "DAY 29/EASY/258. Add Digits",
         "DAY 29/EASY/231. Power of Two",
         "DAY 29/EASY/202. Happy Number",
         "DAY 28/EASY/3545. Minimum Deletions for At Most K Distinct",
-        "DAY 29/EASY/258. Add Digits"
+        "DAY 26/EASY/121. Best Time to Buy and Sell Stock"
     ]
 }
