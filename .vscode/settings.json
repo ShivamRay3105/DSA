@@ -7,6 +7,7 @@
     "java.project.outputPath": "bin",
     "java.project.sourcePaths": [
         "DAY 35/MEDIUM/LCM of Two Numbers",
+        "DAY 35/MEDIUM/Count Divisors",
         "DAY 35/MEDIUM/Add Two Fractions",
         "DAY 35/MEDIUM/3964. Minimum Lights to Illuminate a Road",
         "DAY 34/EASY/3894. Traffic Signal Color",
@@ -23,6 +24,6 @@
         "DAY 29/EASY/202. Happy Number",
         "DAY 28/EASY/3545. Minimum Deletions for At Most K Distinct",
         "DAY 26/EASY/121. Best Time to Buy and Sell Stock",
-        "DAY 35/MEDIUM/Count Divisors"
+        "DAY 35/EASY/Second Largest Element in Array"
     ]
 }
