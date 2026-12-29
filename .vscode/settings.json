@@ -10,6 +10,8 @@
         "DAY 35/MEDIUM/Count Divisors",
         "DAY 35/MEDIUM/Add Two Fractions",
         "DAY 35/MEDIUM/3964. Minimum Lights to Illuminate a Road",
+        "DAY 35/EASY/Second Largest Element in Array",
+        "DAY 35/EASY/268. Missing Number",
         "DAY 34/EASY/3894. Traffic Signal Color",
         "DAY 33/MEDIUM/GCD of Two Numbers",
         "DAY 32/EASY/3842. Toggle Light Bulbs",
@@ -18,12 +20,13 @@
         "DAY 31/EASY/Replace All Zeros With Ones",
         "DAY 31/EASY/507. Perfect Number",
         "DAY 31/EASY/1134. Armstrong Number",
+        "DAY 30/EASY/283. Move Zeroes",
         "DAY 29/EASY/9. Palindrome Number",
         "DAY 29/EASY/258. Add Digits",
         "DAY 29/EASY/231. Power of Two",
         "DAY 29/EASY/202. Happy Number",
         "DAY 28/EASY/3545. Minimum Deletions for At Most K Distinct",
         "DAY 26/EASY/121. Best Time to Buy and Sell Stock",
-        "DAY 35/EASY/Second Largest Element in Array"
+        "DAY 36/Remove Duplicates from Unsorted Array"
     ]
 }
