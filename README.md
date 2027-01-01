@@ -325,3 +325,4 @@
 * First Bad Version (LeetCode #278)
 * Check Palindrome Recursive
 * Print 1 to N or N to 1 (Recursion)
+* Pow(x, n) (LeetCode #50)
