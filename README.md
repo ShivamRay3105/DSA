@@ -330,3 +330,4 @@
 * Climbing Stairs (LeetCode #70)
 * Unique Paths (LeetCode #62)
 * Second Largest Digit in a String (LeetCode #1796)
+* Single Number (LeetCode #136)
