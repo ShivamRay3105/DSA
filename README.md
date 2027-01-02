@@ -329,5 +329,11 @@
 * Fibonacci Number (LeetCode #509)
 * Climbing Stairs (LeetCode #70)
 * Unique Paths (LeetCode #62)
+
+## DAY 39
+### EASY
 * Second Largest Digit in a String (LeetCode #1796)
 * Single Number (LeetCode #136)
+
+### MEDIUM
+* Leaders in an Array
